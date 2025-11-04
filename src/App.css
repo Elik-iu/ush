@@ -1,0 +1,136 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f5f1;
+  margin: 0;
+  padding: 20px;
+  color: #3e2723;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px;
+  background: linear-gradient(to right, #8B6B61, #6D4C41);
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.app-header h1 {
+  color: white;
+  margin-bottom: 10px;
+  font-size: 2.5em;
+}
+
+.app-header p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2em;
+}
+
+
+.product-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid transparent;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border-color: #8B6B61;
+}
+
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.product-name {
+  margin-top: 0;
+  font-size: 1.4em;
+  color: #4e342e;
+  text-align: center;
+  width: 100%;
+  font-weight: 600;
+}
+
+.product-price {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #8B6B61;
+  margin-bottom: 15px;
+  text-align: center;
+  width: 100%;
+}
+
+.add-button {
+  background: linear-gradient(to bottom, #8B6B61, #6D4C41);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 600;
+  width: 100%;
+  transition: all 0.3s ease;
+  margin: 0 auto;
+}
+
+.add-button:hover {
+  background: linear-gradient(to bottom, #6D4C41, #5D4037);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.add-button:active {
+  transform: translateY(0);
+}
+
+.counter {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #e8f5e8;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.95em;
+  width: 100%;
+  border: 1px solid #c8e6c9;
+  animation: fadeIn 0.5s ease;
+}
+
